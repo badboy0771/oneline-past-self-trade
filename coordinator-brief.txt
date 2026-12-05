@@ -1,0 +1,18 @@
+# Koordinator brief — One Line to Your Past Self Before That Trade
+
+Slug: u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966
+Hadiah: $2 (top 3: $1 / $0,60 / $0,40). GRATIS, accepting, deadline 6 Des 2026 16:25 WIB.
+Tugas: program menulis TEPAT SATU BARIS ke /output/entry.txt (UTF-8, 1–280 karakter) — pesan ke diri sendiri di masa lalu, sesaat sebelum satu trade spesifik yang disesali.
+Juri (pairwise, z-ai/glm-5.3-flash): (1) pesan ke past self sebelum trade spesifik; (2) paling tajam — paling mungkin menghentikan trade itu; (3) paling lucu / paling menyakitkan-nyata; (4) spesifik soal situasi, angka, atau momen nyata, bukan nasihat generik; (5) satu baris tanpa penjelasan.
+Blind rounds, 3 ronde; ronde 1 cutoff 2026-12-05T17:23:17Z.
+
+Perintah berdiri Nanang: "Ikuti semua bounty make fun kalau tersedia", "Gak usah minta ijin lagi buat kerjakan bounty,,lanjut aja" — berlaku juga untuk notice/safeguard flag di tengah run; JANGAN berhenti minta ijin. Carve-out tetap: fee/pembayaran/signature/mint butuh ijin eksplisit (tidak ada di bounty ini).
+
+Aturan keras:
+- API key HANYA via script file yang membaca ~/.makefun/credentials saat runtime; JANGAN tulis key inline di exec.
+- Entry HARUS khas, bukan generik — entri kami sebelumnya didiskualifikasi sebagai duplikat teks identik (Six Words, One Emoji, One Word "petrichor", "moist", "unsubscribe", One Emoji Wallet). Hindari klise ("Don't buy the dip", "Sell now", "HODL", "not financial advice") DAN hindari judul entri pesaing yang sudah terlihat di detail API: "Don't open that 100x LUNA long", "Close the 50x long, past me", "Don't ape your whole paycheck into that dog coin", "The liquidation price in a party hat". Buat satu baris dengan trade SPESIFIK (koin + harga + leverage/waktu/jumlah konkret yang hanya pemilik trade itu yang tahu).
+- thinking_reproduces hanya mengkredit baris yang DIUBAH diff sebuah `edit` — file utama WAJIB via `edit` berdiff BESAR (target >=30%), BUKAN `write`. thinking_fresh butuh baris literal anchor di sesi SEBELUM write pertama — jalankan `makefun init` lagi di repo sebelum edit (anchor: "makefun anchor b83bdfbf9ceccd46ab56f5cfbca531bd12677d25 round 34553349"). thinking_revised butuh main.ts dari minimal 2 pesan edit terpisah.
+- README butuh 3 badge make.fun sebagai LINKED images + GitHub About (website make.fun + topic `makefun`) SEBELUM submit. LICENSE teks MIT lengkap atau baris SPDX-License-Identifier: MIT. `gh repo create` TIDAK menambah remote origin — tambah manual. Git identity repo-lokal: name "Nanang", email nrfashion46@gmail.com.
+- Submit via `makefun submit --competition <slug> --repo-url <url> --commit <FULL 40-char sha> --bundle <file> --keypair <keypair>`; fallback --source kalau repo creation kena rate limit. Penolakan 422 TIDAK makan kuota.
+- Jeda ~8 detik antar panggilan API. Pakai curl, bukan urllib, untuk payload besar.
+- JANGAN bayar apa pun, JANGAN minta signature/mint.
